@@ -2,11 +2,11 @@ version: 1
 
 sources:
   - channel: bookworm main contrib
-    url: https://snapshot.debian.org/archive/debian/20260716T082409Z
+    url: https://snapshot.debian.org/archive/debian/20261218T082744Z
   - channel: bookworm-security main
-    url: https://snapshot.debian.org/archive/debian-security/20260716T114414Z
+    url: https://snapshot.debian.org/archive/debian-security/20261217T215932Z
   - channel: bookworm-updates main
-    url: https://snapshot.debian.org/archive/debian/20260716T082409Z
+    url: https://snapshot.debian.org/archive/debian/20261218T082744Z
 
 archs:
   - "amd64"
